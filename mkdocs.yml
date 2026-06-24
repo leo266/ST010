@@ -1,0 +1,26 @@
+site_name: Raspberry Pi Pico 2 WH Starter Kit
+site_description: Standalone documentation project for the Raspberry Pi Pico 2 WH starter kit
+docs_dir: docs
+
+theme:
+  name: mkdocs
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Project 1: project1.md
+  - Project 2: project2.md
+  - Project 3: project3.md
+  - Project 4: project4.md
+  - Project 5: project5.md
+  - Project 6: project6.md
+  - Project 7: project7.md
+  - Project 8: project8.md
+  - Project 9: project9.md
